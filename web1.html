@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Caelifera 3031</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+        body {
+            margin: 0;
+            padding: 50px;
+            font-family: 'Share Tech Mono', monospace;
+            line-height: 1.8;
+            color: white;
+            background: black;
+        }
+
+        /* Imagen fija detrás del texto */
+        .background-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('Caelifeira.png'); /* Tu imagen local */
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+            filter: brightness(0.4); /* Opcional para que el texto resalte */
+        }
+
+        .text {
+            max-width: 600px;
+            font-size: 1.3em;
+            white-space: pre-wrap; /* <- Aquí se respetan espacios y saltos de línea */
+        }
+
+        .signature {
+            margin-top: 40px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-image"></div>
+
+    <div class="text">
+Hello.
+The hidden message is in this message:
+
+R8OpbmVzaXMgNjozIApQcm92ZXJiaW9zIDI0OjIxIApFY2xlc2lhc3TDqXMgMTI6MSAKVGVzYWxvbmljZW5zZXMgNToyNCAKUHJvdmVyYmlvcyAxMTozMCAKRmlsaXBlbnNlcyA0OjEzIApQcm92ZXJiaW9zIDM6NQ==
+
+The answer to the hidden message and the other riddles will always be in Spanish.
+
+If you succeed, you will be able to move on to the next test and get closer and closer to becoming one of us.
+
+Good luck.
+<span class="signature">3031</span>
+    </div>
+</body>
+</html>
